@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Familia - Fan Page</title>
+  <!-- Tu plantilla pide estilos.css (fíjate en la e) -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>la Familia</h1>
+  
+    <nav>
+      <ul>
+        <!-- Enlaces corregidos y válidos -->
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="inicio.html">kikingball</a></li>
+  
+      </ul>
+    </nav>
+  </header>
+  
+  <main>
+    <!-- COLUMNA IZQUIERDA: CONTENIDO PRINCIPAL -->
+    <section>
+      <h1>Amor de mamá </h1>
+      <p>  es un vínculo afectivo profundo y desinteresado que une a una madre con sus hijos. Se caracteriza por ser incondicional, protector y constante, actuando como un pilar fundamental para el desarrollo emocional, la seguridad y la supervivencia desde el nacimiento</p>
+      <img src="foto1.jpg">
+      <h2> Amor de abuela </h2>
+      <p>El amor de abuela es un vínculo único e incondicional. A menudo se describe como un afecto libre de las presiones de la crianza, donde prima la paciencia, la complicidad y el consentimiento, convirtiéndose en un refugio emocional y un recuerdo imborrable para toda la </p>
+        <img src="foto2.jpg"
+ 
+      
+      <!-- Colocamos un video de ejemplo, tú puedes cambiar la ruta en src -->
+      <video src="video.mp4" autoplay loop controls></video>
+          
+          
+      
+          <h3> Amor de Tia</h3> 
+       <p> Es esa figura a la que los sobrinos pueden acudir cuando necesitan un consejo o apoyo, muchas veces sin el temor a ser </p>
+      
+      <!-- Imagen ilustrativa en la sección -->
+      <img src="foto3.jpg" alt="Carrera de autos">
+      <h2>Amor de madrina</h2>
+      <p>El amor de una madrina es una mezcla única entre madre, confidente y mejor amiga. Nace en el corazón, no en el vientre, y se caracteriza por ser incondicional, paciente y presente en cada etapa importante de la vida.</p>
+          <img src="foto4.jpg"
+    </section>
+    
+    <!-- COLUMNA DERECHA: APARTADOS Y GALERÍA INTERACTIVA -->
+    <aside>
+      <h1>Amor de papa</h1>
+      <p>El amor paternal es el vínculo afectivo, protector y de guía que un padre (o figura paterna) desarrolla hacia sus hijos. Es una fuerza transformadora que se basa en el apoyo incondicional y juega un rol fundamental en el desarrollo emocional, la seguridad y la autoestima de los hijos</p>
+      <img src="foto5.jpg" alt="papi">
+      <h2>Amor de primos</h2> 
+      <p>El amor de primos basado en la amistad es un vínculo único. Son los primeros amigos de la infancia, cómplices de travesuras y confidentes. Representan una relación leal y sin juzgar, similar a la de un hermano elegido, que combina el cariño de la familia con la libertad de una amistad verdadera</p>
+      
+      <!-- Las tres imágenes que pide la estructura de tu aside -->
+      <img src="foto6.jpg" alt="Auto 6">
+      <img src="foto7.jpg" alt="Auto 7">
+     
+
+   <div class="galeria">
+  <h3>Galería de Fotos</h3>
+  <!-- Mantenemos tu id correcto y tu foto inicial -->
+  <img id="fotoPrincipal" src="html.jpg" width="500">
+  <br>
+  <h1>foto de yosmerys</h1>
+  
+  <!-- Los botones ahora ejecutan las funciones directamente -->
+  <button id="btnAtras" onclick="cambiarFoto(-1)">Anterior</button>
+  <button id="btnSiguiente" onclick="cambiarFoto(1)">Siguiente</button>
+</div>
+
+<!-- EL CÓDIGO DE LAS FOTOS DIRECTO AQUÍ PARA QUE NO FALLE -->
+<script>
+  // Pon aquí la lista de tus fotos locales exactas:
+  const misFotos = [
+    "foto9.jpg", 
+    "html.jpg",
+      "foto11.jpg",
+  ];
+  
+  let indiceActual = 0;
+
+  function cambiarFoto(direccion) {
+    // Sumamos o restamos al índice según el botón presionado
+    indiceActual = indiceActual + direccion;
+    
+    // Si se pasa del final, vuelve a la primera
+    if (indiceActual >= misFotos.length) {
+      indiceActual = 0;
+    }
+    // Si se va antes del principio, va a la última
+    if (indiceActual < 0) {
+      indiceActual = misFotos.length - 1;
+    }
+    
+    // Cambiamos la imagen en la pantalla
+    document.getElementById('fotoPrincipal').src = misFotos[indiceActual];
+  }
+</script>
+     
+      <script src="script.js"></script>
+    </aside>
+  </main>
+  
+  <footer>
+    <p>creado por: Yosmerys &copi; 2026</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>El amor por el kickingball</title>
+  <!-- Esta línea es el puente. Busca el archivo estilos.css en tu misma carpeta -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1> El Kickingball</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="inicio.html">kickingball</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <main>
+    <section>
+      <h1>Como hacer un buen entrenamiento</h1>
+      <p>Un buen calentamiento para kickingball debe durar entre 15 y 20 minutos, combinando ejercicios cardiovasculares, movilidad articular y estiramientos dinámicos. Esto eleva la temperatura corporal, lubrica las articulaciones y prepara los músculos para patear, correr y lanzar, previniendo lesiones graves.</p>
+    
+      <h2>1. Medidas de el campo de kickingball</h2>
+      <p> El campo completo de kickingball tiene forma de diamante y requiere un área similar a la de un campo de sóftbol. Para las categorías oficiales (Pre-Juvenil, Juvenil, Adulto y Master), la distancia entre cada base es de 21,10 m.</p>
+      
+      <h2> Cuantas jugadoras van en el campo y nombre de sus posiciones  </h2>
+      <p> En el campo de juego de kickingball (o kikimbol) participan 10 jugadoras a la defensiva.Las posiciones se dividen en dos áreas principales:Cuadro Interior (Infield):Lanzadora (P): Lanza el balón hacia el home.Receptora (C): Recibe el balón detrás del home.Primera Base (1B)Segunda Base (2B)Tercera Base (3B)Campocorto (SS): Entre la segunda y tercera base.Jardín Exterior (Outfield):Jardinera Izquierda (LF)Jardinera Central (CF)Jardinera Derecha (RF)</p>
+ 
+      <h3> Pateo de balon </h3>   
+      <video src="video1.mp4" autoplay loop controls></video>
+      
+      <h4> Medidas de el balon</h4>
+      <p> circunferencia de 63,5 cm, como máximo y de 63 cm como mínimo y su peso al comienzo del partido, no será mayor de 360 grs, ni menor de 350 grs..</p>
+      
+      <img src="foto1.jpg" alt="Vuelo">
+      
+    </section>
+    
+    <aside>
+      <h1> Reglas </h1>
+      <p>Por Strikes: Acumular 3 strikes (fallar el tiro o dejar pasar lanzamientos buenos).Por Aire: Catchar el balón pateado en el aire antes de tocar el suelo.Por Toque: Tocar a la corredora con el balón fuera de una base.Por Fuerza: Pisar la base antes de que llegue la corredora oblig</p>
+      <img src="foto8.jpg" >
+      
+      <img src="foto9.jpg">
+     
+    
+    
+      <div class="galeria">
+  <h3>Galería de mery</h3>
+  <img id="fotoPrincipal.jpg" src="foto15.jpg" width="500">
+  <br>
+  <button id="btnAtraskickingball" onclick="cambiarFotokickingball(-1)">Anterior</button>
+  <button id="btnSiguientekickingball" onclick="cambiarFotokickingball(1)">Siguiente</button>
+</div>
+
+<script>
+  // Fotos para la página de dragones
+  const fotoskickingball = [
+    "foto14.jpg", 
+    "foto15.jpg",  
+    "foto16.jpeg",
+  ];
+  
+  let indicekickingbal = 0;
+
+  function cambiarFotokickingball(direccion) {
+    indicekickingball = indicekickingball + direccion;
+    
+    if (indicekickingball >= fotoskickingball.length) {
+      indicekickingball = 0;
+    }
+    if (indicekickingball < 0) {
+      indicekickingball = fotoskickingball.length - 1;
+    }
+    
+    document.getElementById('fotoPrincipal.jpg').src = fotoskickingball[indicekickingball];
+  }
+      
+</script>
+
+      <script src="script.js"></script>
+    </aside>
+  </main>
+  
+  <footer>
+    <p>Diseñado por: Yosmerys </p>
+  </footer>
+
+</body>
+</html>
